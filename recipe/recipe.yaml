@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tobler
-  version: "0.14.1"
+  version: "0.15.0"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 4cbb188fccdb291a8df5b47be69b4062713674840139d66e5cb5f8ec3d2b107d
+  sha256: b7daad7782704e8111432d7e8198023290fe5db7d3dfbde255e429003bc94691
 
 build:
   number: 0
