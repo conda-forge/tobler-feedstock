@@ -3,7 +3,7 @@ schema_version: 1
 context:
   name: tobler
   version: "0.15.0"
-  python_min: "3.12"
+  python_min: "3.13"
 
 package:
   name: ${{ name|lower }}
@@ -27,15 +27,16 @@ requirements:
   run:
     - python >=${{ python_min }}
     - geopandas >=1.0
+    - h3-py >4.2
     - joblib >=1.4
     - libpysal >=4.10
     - numpy >=2.0
     - pandas >=2.2
-    - rasterio >=1.4
-    - rasterstats >=0.20
-    - scipy >=1.13
-    - statsmodels >=0.14
-    - tqdm >=4.67
+    - rasterio >=1.5
+    - rasterstats >=0.21
+    - scipy >=1.16
+    - statsmodels >=0.15
+    - tqdm >=4.68
 
 tests:
   - python:
